@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+firmware/
+backups/
+logs/
+.DS_Store
+devices.yaml
+.ruff_cache/
